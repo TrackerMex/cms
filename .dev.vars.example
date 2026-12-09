@@ -1,0 +1,9 @@
+# Opcional: credenciales S3 de R2 para subir archivos directo al bucket (URLs prefirmadas).
+# Sin ellas, los archivos se suben a través del Worker (límite ~100 MB por archivo).
+R2_ACCOUNT_ID=
+R2_ACCESS_KEY_ID=
+R2_SECRET_ACCESS_KEY=
+
+# Opcional: JSON de la cuenta de servicio de Google con permiso de edición en "Plan Detallado CL".
+# En producción: pnpm wrangler secret put CUSTOM_LAB_SHEETS_ACCOUNT
+CUSTOM_LAB_SHEETS_ACCOUNT=
